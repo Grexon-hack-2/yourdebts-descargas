@@ -4,6 +4,7 @@ APK de la app Android de YourDebts. La app consulta `https://your-debts-v2.web.a
 
 | Versión | Archivo |
 |---|---|
+| 1.6 | [apk/YourDebts-1.6.apk](apk/YourDebts-1.6.apk) |
 | 1.5 | [apk/YourDebts-1.5.apk](apk/YourDebts-1.5.apk) |
 | 1.4 | [apk/YourDebts-1.4.apk](apk/YourDebts-1.4.apk) |
 | 1.3 | [apk/YourDebts-1.3.apk](apk/YourDebts-1.3.apk) |
